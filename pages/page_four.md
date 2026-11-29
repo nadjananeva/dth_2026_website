@@ -1,31 +1,32 @@
-Assignment 1: current technologies
+# Assignment 1: current technologies
 
-Introduction:
+## Introduction:
 
 In this assignment I will present a list of 10 digital technologies I use in my daily life. This list will then be ranked based on what I believe to be most necessary for my daily life to be completed effectively and finally there will be a deep dive of three examples. One will be of a digital technology that was imposed on me and two that I chose myself. 
 
 To complete this assignment there will be used empirical data. This data on myself as a study subject I will be collection of which digital technologies I use and why. The data on which the list was built on was gathered thrice. Once on September 3th, the second time the 23th of September and finally the 28th September. The data was collected by going into my Iphone’s battery as well as Screen Time. The same process was repeated for my laptop as these are two devices I use daily and believe best will provide the objective and necessary information of technologies. Additionally inspiration from the list made in class on the 3th of September will also be included.
 
-Analysis:
+## Analysis:
 
-The list itself
+<em>The list itself</em>
 
 The list itself unorganised looks like this:
 
-Wifi
-Clock app
-Rejsekort
-Brightspace
-Tiktok
-Youtube
-Chrome
-Bank app - in my case Middelfart Sparekasse
-MitID
-Messenger
-
+<ol>
+<li>Wifi</li>
+<li>Clock app</li>
+<li>Rejsekort</li>
+<li>Brightspace</li>
+<li>Tiktok</li>
+<li>Youtube</li>
+<li>Chrome</li>
+<li>Bank app - in my case Middelfart Sparekasse</li>
+<li>MitID</li>
+<li>Messenger</li>
+</ol>
 This part of the analysis will comment on if the following digital technology was chosen or imposed on me from my arguments. 
 
-Starting with Wifi I would argue for its imposition as the entire internet relies on it for anyone who wishes to have digital life. The only Wifi I would argue to choosing freely is my home-wifi or whether to join a store/transport wifi’s fx. Some might argue that one can also use data, but this assumption relies on the user having a phone and subsequently a provider. As for whom Wifi is imposed by, I believe is too broad of a question as too many use it to pinpoint one exact person, country or company. 
+Starting with Wifi I would argue for its imposition as the entire internet relies on it for anyone who wishes to have digital life. The only Wifi I would argue to choosing freely is my own or whether to join public wifis. Some might argue that one can also use data, but this assumption relies on the user having a phone and subsequently a provider. 
 
 The clock app is in my case entirely self-imposed. I use it everyday to wake up and therefore have decided this serves me best. Some might have an alarm clock and therefore not use this app as often.
 
@@ -41,21 +42,21 @@ As for MitID, it is imposed on me by the Danish government. This is something I 
 
 Finally, Messenger I would argue is self-imposed. I could use Snapchat or Instagram. But I have chosen to communicate with friends, family and classmates through messenger.  
 
-The ranking
+<em>The ranking</em>
 
 For the second part of the assignment I have ranked the 10 digital technologies based on importance. 
-
-MitID
-Bank App
-Wifi
-Rejsekort
-Brightspace
-Messenger
-Chrome
-Clock app
-Youtube
-Tiktok
-
+<ol>
+<li>MitID</li>
+<li>Bank App</li>
+<li>Wifi</li>
+<li>Rejsekort</li>
+<li>Brightspace</li>
+<li>Messenger</li>
+<li>Chrome</li>
+<li>Clock app</li>
+<li>Youtube</li>
+<li>Tiktok</li>
+</ol>
 I have chosen MitID and my bank in the top 3 ones. This is because my entire life in Denmark is connected to MitID and the bank app is also important for covering my cost of living. As we talked about in class, if MitID stopped working, so would my bank, but as mentioned before this will affect my university as SU and mitstudie are connected to it. My CPR number too. If MitID stopped working I would do what we were taught in class and go to the website “Get MitID again - with your passport/ID card” (MitID, n.d.) and take it from there.
 
 I have had my bank app stop working previously. This has been during fx. maintenance. In those cases I just waited for the issue to be fixed, but if it permanently stopped working I would go to my bank in person and figure out why they are shutting down and how this will proceed moving forward. 
@@ -66,7 +67,7 @@ Rejsekort is next because I don't have a car. If someone did, I'm sure it would 
 
 Finally for brightspace I would also email the university for help and guidance for future proceedings. 
 
-3 deep dive examples
+<em>3 deep dive examples</em>
 
 For an imposed technology I have picked Brightspace. I started my research by going to AU’s website and found that while the standard home page only links to Brightspace, under the Aarhus BSS there is a Brightspace description (Aarhus University, n.d.). Furthermore there is a link to a Studypia with a guide to Brightspace (Elving, n.d.). As this only mentioned the functions of the program and not the ownership i searched “who designed brightspace” in chrome and this lead me to the two top searches in Chrome being a Wikipedia page on a company called D2L (Desire2Learn) which is according to this a “Canada-based global software company with offices in Australia, Brazil, Europe, India, Singapore, and the United States” (Wikipedia contributors, 2026). The second was actually the webpage of the company itself (D2L, 2026 - a). In the about page of their website they write: 
 
@@ -79,7 +80,7 @@ For my second example deep dive I am going to look at Messenger. Messenger is a 
  
 Lastly I'm going to look at Tiktok as an example of a self imposed digital technology. Tiktok was designed by its Chinese parent company ByteDance (Routh & Routh, 2021). This digital technology is a prime example of which jurisdiction has control over data flow with the huge ban debate in the USA (Axelrod, 2024). Many of Tiktok's main investors have been other Chinese companies such as Sequoia Capital, SoftBank Group KKR, General Atlantic, and Coatue Management (Untaylored, 2026).
 
-Reflection
+## Reflection
 
 It was decently easy to come up with things that fill up the list as there was an abundance of data. Where the challenge comes in is not only sorting, but in seeing which actually are worth putting on the list as there are many more digital applications that didn't make the list. This I believe is an example of the huge amount of digitalisation we rely on today. Another observation would be the interconnectedness of making the list. If I have a rejsekort it needs to be connected to my bank. My bank is connected to my MitID and so on. Here I wish to point out that my life is not an objective truth but there are other examples and this assignment was more of a subjective report. Additionally this has not only been an introduction to what digital technologies are and their uses in the average person's life which will be significant for our future, this assignment is also reflective of the first class we had on this topic where questions such as the reason behind using a digital technology and how this is decided along with the effects this has on users were central. This is why the third question was also a good exercise in how to searching for information online regarding the digital technologies we use in our daily lifes. While it was a hard question to answer as not all information is easily available, personally I would argue that the second question was hardest for me as it showed how many small things are not just present for entertainment on my devices but actually help my daily life circulate in the background without me putting enough care or appreciation for those technologies. MitID was an example of how important access to the systems we use are and speaks to who we want to be able to use said systems. While they can help make an experienced or knowledgeable user's life easier, a senior citizen could fx. struggle more. If I lost my phone or moved to another country I feel like the first three things to break would be my bank, then I would discover its connection to MitID and along with this ways of contacting the people I need help from if I don't have another device nearby. 
 
