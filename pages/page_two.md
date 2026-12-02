@@ -20,7 +20,6 @@ In some cases there might a requirement for in-house expertise which can cause a
 ## References
 <br>Mayo, C. (2024, Marts 19) The risks of Open-Source software.<br> https://www.doppler.com/blog/the-risks-of-open-source-software 
 <br>retrieved 27/10-2026
-
 <br>Muñoz, B. (2025, May 28). What is open-source software: pros and cons. SMOWL Proctoring | Supervision system for online exams. <br>https://smowl.net/en/blog/what-is-open-source-software/ 
 <br>retrieved 27/10-2026
 <br>Ulac, M. (2025, November 3). Exploring open source security challenges Benefits for developers. Linux Security. <br>https://linuxsecurity.com/features/must-read-articles/examining-open-source-benefits-security-challenges-2 
