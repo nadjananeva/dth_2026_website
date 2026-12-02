@@ -87,39 +87,38 @@ It was decently easy to come up with things that fill up the list as there was a
 ## References
 Reference list: 
 
-<br> Aarhus University. (n.d.). Brightspace.<br> https://studerende.au.dk/en/studies/subject-portals/aarhus-bss/brightspace
-<br>Retrieved September 28, 2026 
-<br>Axelrod, T. (2024, March 17). Ban TikTok? Debate creates strange bedfellows with an eye on 2024 election. ABC News. <br>https://abcnews.com/Politics/tiktok-debate-creates-strange-bedfellows-eye-2024-election/story?id=108081503
-<br>Retrieved September 29, 2026 
-<br>Bahr, C., & GmbH, U. (2025, June 30). Facebook privacy policy: A complete guide for businesses. Consent Management Platform (CMP) Usercentrics.<br> https://usercentrics.com/guides/privacy-policies-of-major-platforms/
-<br>Retrieved September 29, 2026 
-<br>D2L. (2024, November 12). Aarhus University | D2L.<br> https://www.d2l.com/en-eu/why-d2l/customers/aarhus-university/
-<br>Retrieved September 28, 2026 
-<br>D2L. (2026, April 2). About D2L: Story & mission.<br> https://www.d2l.com/en-eu/about/
+Aarhus University. (n.d.). Brightspace.<br> https://studerende.au.dk/en/studies/subject-portals/aarhus-bss/brightspace
+<br>Retrieved September 28, 2026 <br>
+Axelrod, T. (2024, March 17). Ban TikTok? Debate creates strange bedfellows with an eye on 2024 election. ABC News. <br>https://abcnews.com/Politics/tiktok-debate-creates-strange-bedfellows-eye-2024-election/story?id=108081503
+<br>Retrieved September 29, 2026 <br>
+Bahr, C., & GmbH, U. (2025, June 30). Facebook privacy policy: A complete guide for businesses. Consent Management Platform (CMP) Usercentrics.<br> https://usercentrics.com/guides/privacy-policies-of-major-platforms/
+<br>Retrieved September 29, 2026 <br>
+D2L. (2024, November 12). Aarhus University | D2L.<br> https://www.d2l.com/en-eu/why-d2l/customers/aarhus-university/
+<br>Retrieved September 28, 2026 <br>
+D2L. (2026, April 2). About D2L: Story & mission.<br> https://www.d2l.com/en-eu/about/
 <br>Retrieved September 28, 2026 
 <br>D2L Inc. - Investor Relations. (n.d.). <br>https://ir.d2l.com/overview/default.aspx 
-<br>Retrieved September 29, 2026 
-<br>D2L Inc. announces second quarter 2027 financial results. (n.d.).<br> https://ir.d2l.com/news/news-details/2026/D2L-Inc--Announces-Second-Quarter-2027-Financial-Results/default.aspx 
-<br>Retrieved September 29, 2026 
-<br> Glen, & Glen. (2026, June 12). The history of Facebook Messenger: From Facebook Chat to a Billion-User app. Botnation AI. <br>https://botnation.ai/en/history-facebook-messenger/
-<br>Retrieved September 29, 2026 
-<br>University of Ottawa Deepens Strategic Relationship with a 12-Year Renewal of D2L Brightspace. (n.d.). <br>https://ir.d2l.com/news/news-details/2026/University-of-Ottawa-Deepens-Strategic-Relationship-with-a-12-Year-Renewal-of-D2L-Brightspace/default.aspx
-<br> Retrieved September 29, 2026 
-<br>Elving, P. R. (n.d.). Brightspace. https://studypedia.au.dk/en/learning-tools/brightspace
-<br>Retrieved September 28, 2026 
-<br>Hill, Phil (2017) D2L again misusing academic data for Brightspace marketing claims. (2017, February 24). e-Literate. <br>https://eliterate.us/d2l-again-misusing-academic-data-for-brightspace-marketing-claims/
-<br>Retrieved September 29, 2026 
-<br>Mangalindan, J. (2011, January 11). Timeline: Where Facebook got its funding | Fortune. Fortune.<br> https://fortune.com/2011/01/11/timeline-where-facebook-got-its-funding/
-<br>Retrieved September 29, 2026 
-<br>Meta Data Processing Terms (1) Facebook. (n.d.). <br> https://www.facebook.com/legal/terms/dataprocessing 
+<br>Retrieved September 29, 2026 <br>
+D2L Inc. announces second quarter 2027 financial results. (n.d.).<br> https://ir.d2l.com/news/news-details/2026/D2L-Inc--Announces-Second-Quarter-2027-Financial-Results/default.aspx 
+<br>Retrieved September 29, 2026 <br> 
+Glen, & Glen. (2026, June 12). The history of Facebook Messenger: From Facebook Chat to a Billion-User app. Botnation AI. <br>https://botnation.ai/en/history-facebook-messenger/
+<br>Retrieved September 29, 2026 <br>
+University of Ottawa Deepens Strategic Relationship with a 12-Year Renewal of D2L Brightspace. (n.d.). <br>https://ir.d2l.com/news/news-details/2026/University-of-Ottawa-Deepens-Strategic-Relationship-with-a-12-Year-Renewal-of-D2L-Brightspace/default.aspx
+<br> Retrieved September 29, 2026 <br>
+Elving, P. R. (n.d.). Brightspace. https://studypedia.au.dk/en/learning-tools/brightspace
+<br>Retrieved September 28, 2026 <br>
+Hill, Phil (2017) D2L again misusing academic data for Brightspace marketing claims. (2017, February 24). e-Literate. <br>https://eliterate.us/d2l-again-misusing-academic-data-for-brightspace-marketing-claims/
+<br>Retrieved September 29, 2026 <br>
+Mangalindan, J. (2011, January 11). Timeline: Where Facebook got its funding | Fortune. Fortune.<br> https://fortune.com/2011/01/11/timeline-where-facebook-got-its-funding <br>Retrieved September 29, 2026 <br>
+Meta Data Processing Terms (1) Facebook. (n.d.). <br> https://www.facebook.com/legal/terms/dataprocessing 
 <br>Retrieved September 29, 2026 
 <br>Meta Privacy Policy  (n.d.). Metas politik om beskyttelse af personoplysninger – Sådan indsamler. . .<br>https://www.facebook.com/privacy/policy/
-<br>Retrieved September 29, 2026 
-<br>MitID. (n.d.). - Get MitID again with your passport/ID card <br>-https://www.mitid.dk/en-gb/help/help-universe/other-needs/living-outside-denmark/lost-mitid-danish-passport/ 
-<br>Retrieved September 28, 2026 
-<br>Untaylored.Untaylored, (March 2, 2026) Who owns TikTok? The full ownership structure explained <br> .https://www.untaylored.com/post/who-owns-tiktok 
-<br> Retrieved September 29, 2026 
+<br>Retrieved September 29, 2026 <br>
+MitID. (n.d.). - Get MitID again with your passport/ID card <br>-https://www.mitid.dk/en-gb/help/help-universe/other-needs/living-outside-denmark/lost-mitid-danish-passport/ 
+<br>Retrieved September 28, 2026 <br>
+Untaylored.Untaylored, (March 2, 2026) Who owns TikTok? The full ownership structure explained <br> .https://www.untaylored.com/post/who-owns-tiktok 
+<br> Retrieved September 29, 2026 <br>
 Wikipedia contributors. (2026, August 18). D2L. Wikipedia. 
 <br>https://en.wikipedia.org/wiki/D2L 
-<br>Retrieved September 28, 2026 
+<br>Retrieved September 28, 2026 <br>
 
