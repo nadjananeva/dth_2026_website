@@ -26,7 +26,7 @@ Digital Ansvar (2026, October 19). Deepfakes og falske nøgenbilleder: Hjælp og
 <br>retrieved 31/11-2026
 <br>NHI Mgmt Group. (2026, November 8). Online Fraud and Scam Statistics Guide: Official Loss Figures from the US, UK, EU and Australia.<br>https://nhimg.org/online-fraud-and-scam-statistics-guide
 <br>retrieved 30/11-2026
-<br>NSK (2026, May 22). NSK advarer drenge og unge mænd om økonomisk afpresning med intime billeder | Nyheder | National enhed for Særlig Kriminalitet. <br>https://politi.dk/national-enhed-for-saerlig-kriminalitet/nyhedsliste/nsk-advarer-drenge-og unge-maend-om-oekonomisk-afpresning-med-intime-billeder/2026/05/22 
+<br>NSK (2026, May 22). NSK advarer drenge og unge mænd om økonomisk afpresning med intime billeder | Nyheder | National enhed for Særlig Kriminalitet. <br>https://politi.dk/national-enhed-for-saerlig-kriminalitet/nyhedsliste/nsk-advarer-drenge-og-unge-maend-om-oekonomisk-afpresning-med-intime-billeder/2026/05/22 
 <br> retrieved 01/12-2026
 <br>Online Fraud Report (2026, May 29). Online fraud - people’s experiences across the EU.  European Union Agency for Fundamental Rights.<br> https://fra.europa.eu/da/publication/2026/victims-online-fraud 
 <br>retrieved 30/11-2026
