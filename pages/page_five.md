@@ -11,23 +11,25 @@ On this topic it might also be relevant to discuss what a fitting solution might
 
 ## References
 
-Amir, R. (2026, August 4). Cybercrime is costing the world trillions every year - new report says victims lose an average of nearly $1. . . Yahoo Finance. https://finance.yahoo.com/technology/ai/articles/cybercrime-costing-world-trillions-every-223500830.html 
-	retrieved 31/11-2026
-Digital Ansvar (2026, October 19). Deepfakes og falske nøgenbilleder: Hjælp og lovgivning. https://www.digitaltansvar.dk/artikler/deepfakes 
-	retrieved 01/12-2026
-Gestsson, Ó. S. (2026, February 7). Politiet advarer om stigning i afpresning med AI-nøgenbilleder. NI.dk. https://ni.dk/ni-news/id/2cafeacf-7b95-4f7b-918e-87fa716964ad/Politiet-advarer-om-stigning-i-afpresning-med-AI-n%C3%B8genbilleder 
-	retrieved 01/12-2026
-Imber, D. (2026, October 30). Cyber crime statistics 2026 (UK & global) | AAG IT. AAG IT Services. https://aag-it.com/the-latest-cyber-crime-statistics/
-	retrieved 30/11-2026
-Keegan, P. (2026, August 13). Grok AI fails child safety companies must build safely or face consequences. 5rights. https://5rightsfoundation.com/grok-ai-fails-child-safety-companies-must-build-safely-or-face-consequences/ 
-	retrieved 02/12-2026
-Nielsen, Lukas Lau. (2026, February 9).  Police warn against new and brutal form of fraud Politiken. https://politiken.dk/nyhedsbreve/mine/nyhedsbrev_politiken_edition/art10723114/Police-warn-against-new-and-brutal-form-of-fraud 
-	retrieved 31/11-2026
-NHI Mgmt Group. (2026, November 8). Online Fraud and Scam Statistics Guide: Official Loss Figures from the US, UK, EU and Australia. https://nhimg.org/online-fraud-and-scam-statistics-guide
-	retrieved 30/11-2026
-NSK (2026, May 22). NSK advarer drenge og unge mænd om økonomisk afpresning med intime billeder | Nyheder | National enhed for Særlig Kriminalitet. https://politi.dk/national-enhed-for-saerlig-kriminalitet/nyhedsliste/nsk-advarer-drenge-og unge-maend-om-oekonomisk-afpresning-med-intime-billeder/2026/05/22 
-	retrieved 01/12-2026
-Online Fraud Report (2026, May 29). Online fraud - people’s experiences across the EU.  European Union Agency for Fundamental Rights. https://fra.europa.eu/da/publication/2026/victims-online-fraud 
-	retrieved 30/11-2026
-Scam. (2026). In Merriam-Webster Dictionary. https://www.merriam-webster.com/dictionary/scam
-	retrieved 30/11-2026
+Amir, R. (2026, August 4). Cybercrime is costing the world trillions every year - new report says victims lose an average of nearly $1. . . Yahoo Finance. 
+<br>https://finance.yahoo.com/technology/ai/articles/cybercrime-costing-world-trillions-every-223500830.html 
+<br>retrieved 31/11-2026<br>
+Digital Ansvar (2026, October 19). Deepfakes og falske nøgenbilleder: Hjælp og lovgivning.<br> https://www.digitaltansvar.dk/artikler/deepfakes 
+<br>	retrieved 01/12-2026
+<br>Gestsson, Ó. S. (2026, February 7). Politiet advarer om stigning i afpresning med AI-nøgenbilleder. NI.dk.<br> https://ni.dk/ni-news/id/2cafeacf-7b95-4f7b-918e-87fa716964ad/Politiet-advarer-om-stigning-i-afpresning-med-AI-n%C3%B8genbilleder 
+<br>retrieved 01/12-2026
+<br>Imber, D. (2026, October 30). Cyber crime statistics 2026 (UK & global) | AAG IT. AAG IT Services. <br>https://aag-it.com/the-latest-cyber-crime-statistics/
+<br>retrieved 30/11-2026
+<br>Keegan, P. (2026, August 13). Grok AI fails child safety companies must build safely or face consequences. 5rights. <br>https://5rightsfoundation.com/grok-ai-fails-child-safety-companies-must-build-safely-or-face-consequences/ 
+<br>retrieved 02/12-2026
+<br>Nielsen, Lukas Lau. (2026, February 9).  Police warn against new and brutal form of fraud Politiken.<br> https://politiken.dk/nyhedsbreve/mine/nyhedsbrev_politiken_edition/art10723114/Police-warn-against-new-and-brutal-form-of-fraud 
+<br>retrieved 31/11-2026
+<br>NHI Mgmt Group. (2026, November 8). Online Fraud and Scam Statistics Guide: Official Loss Figures from the US, UK, EU and Australia.<br>https://nhimg.org/online-fraud-and-scam-statistics-guide
+<br>retrieved 30/11-2026
+<br>NSK (2026, May 22). NSK advarer drenge og unge mænd om økonomisk afpresning med intime billeder | Nyheder | National enhed for Særlig Kriminalitet. <br>https://politi.dk/national-enhed-for-saerlig-kriminalitet/nyhedsliste/nsk-advarer-drenge-og unge-maend-om-oekonomisk-afpresning-med-intime-billeder/2026/05/22 
+<br> retrieved 01/12-2026
+<br>Online Fraud Report (2026, May 29). Online fraud - people’s experiences across the EU.  European Union Agency for Fundamental Rights.<br> https://fra.europa.eu/da/publication/2026/victims-online-fraud 
+<br>retrieved 30/11-2026
+<br>Scam. (2026). In Merriam-Webster Dictionary.<br>https://www.merriam-webster.com/dictionary/scam
+<br>retrieved 30/11-2026
+
